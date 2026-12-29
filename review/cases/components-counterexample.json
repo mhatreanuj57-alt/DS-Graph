@@ -1,0 +1,8 @@
+{
+  "topic": "Components",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Count components of A-B and C-D",
+  "expect": "There are two components",
+  "variant": "Counterexample",
+  "verify": "Construct a plausible wrong answer by changing one assumption. Identify the first observable difference from the expected result."
+}
