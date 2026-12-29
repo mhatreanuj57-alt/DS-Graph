@@ -1,0 +1,8 @@
+{
+  "topic": "Topological order",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Order directed A to B and B to C",
+  "expect": "A precedes B and B precedes C",
+  "variant": "Counterexample",
+  "verify": "Construct a plausible wrong answer by changing one assumption. Identify the first observable difference from the expected result."
+}
