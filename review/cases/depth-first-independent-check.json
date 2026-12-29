@@ -1,0 +1,8 @@
+{
+  "topic": "Depth first",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Traverse A-B, A-C, B-D recursively from A alphabetically",
+  "expect": "The visit order is A B D C",
+  "variant": "Independent check",
+  "verify": "Compute the same result with a second method or reference implementation and reconcile any discrepancy."
+}
