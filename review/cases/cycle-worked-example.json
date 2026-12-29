@@ -1,0 +1,8 @@
+{
+  "topic": "Cycle",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Add C-A to A-B and B-C",
+  "expect": "A triangle cycle exists",
+  "variant": "Worked example",
+  "verify": "Trace the fixture by hand. Record the intermediate values and compare the final result with the stated expectation."
+}
