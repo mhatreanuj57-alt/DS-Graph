@@ -1,0 +1,8 @@
+{
+  "topic": "Cycle",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Add C-A to A-B and B-C",
+  "expect": "A triangle cycle exists",
+  "variant": "Boundary",
+  "verify": "Reduce the fixture to the smallest valid case. Derive its expected result before testing it."
+}
