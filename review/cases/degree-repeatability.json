@@ -1,0 +1,8 @@
+{
+  "topic": "Degree",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Count neighbors of B in A-B, B-C, B-D",
+  "expect": "B has degree three",
+  "variant": "Repeatability",
+  "verify": "Repeat the exercise twice with identical inputs and fixed randomness. Compare the relevant outputs and account for any variation."
+}
