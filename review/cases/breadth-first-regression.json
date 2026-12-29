@@ -1,0 +1,8 @@
+{
+  "topic": "Breadth first",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Traverse A-B, A-C, B-D from A alphabetically",
+  "expect": "The visit order is A B C D",
+  "variant": "Regression",
+  "verify": "Create a minimal failing example for the most likely mistake. Write an assertion that accepts the reference behavior and rejects that mistake."
+}
