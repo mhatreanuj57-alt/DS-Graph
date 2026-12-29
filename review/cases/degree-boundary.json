@@ -1,0 +1,8 @@
+{
+  "topic": "Degree",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Count neighbors of B in A-B, B-C, B-D",
+  "expect": "B has degree three",
+  "variant": "Boundary",
+  "verify": "Reduce the fixture to the smallest valid case. Derive its expected result before testing it."
+}
