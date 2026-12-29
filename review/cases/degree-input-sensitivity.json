@@ -1,0 +1,8 @@
+{
+  "topic": "Degree",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Count neighbors of B in A-B, B-C, B-D",
+  "expect": "B has degree three",
+  "variant": "Input sensitivity",
+  "verify": "Change one input while holding all others fixed. Predict the change, then compare it with the observed result."
+}
