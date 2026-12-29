@@ -1,0 +1,8 @@
+{
+  "topic": "Breadth first",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Traverse A-B, A-C, B-D from A alphabetically",
+  "expect": "The visit order is A B C D",
+  "variant": "Input sensitivity",
+  "verify": "Change one input while holding all others fixed. Predict the change, then compare it with the observed result."
+}
