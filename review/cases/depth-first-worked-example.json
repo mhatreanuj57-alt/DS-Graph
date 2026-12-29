@@ -1,0 +1,8 @@
+{
+  "topic": "Depth first",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Traverse A-B, A-C, B-D recursively from A alphabetically",
+  "expect": "The visit order is A B D C",
+  "variant": "Worked example",
+  "verify": "Trace the fixture by hand. Record the intermediate values and compare the final result with the stated expectation."
+}
