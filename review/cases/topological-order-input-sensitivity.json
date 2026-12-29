@@ -1,0 +1,8 @@
+{
+  "topic": "Topological order",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Order directed A to B and B to C",
+  "expect": "A precedes B and B precedes C",
+  "variant": "Input sensitivity",
+  "verify": "Change one input while holding all others fixed. Predict the change, then compare it with the observed result."
+}
