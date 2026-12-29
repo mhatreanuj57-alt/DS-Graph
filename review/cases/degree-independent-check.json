@@ -1,0 +1,8 @@
+{
+  "topic": "Degree",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Count neighbors of B in A-B, B-C, B-D",
+  "expect": "B has degree three",
+  "variant": "Independent check",
+  "verify": "Compute the same result with a second method or reference implementation and reconcile any discrepancy."
+}
