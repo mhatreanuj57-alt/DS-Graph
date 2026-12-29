@@ -1,0 +1,8 @@
+{
+  "topic": "Cycle",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Add C-A to A-B and B-C",
+  "expect": "A triangle cycle exists",
+  "variant": "Independent check",
+  "verify": "Compute the same result with a second method or reference implementation and reconcile any discrepancy."
+}
