@@ -1,0 +1,8 @@
+{
+  "topic": "Cycle",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Add C-A to A-B and B-C",
+  "expect": "A triangle cycle exists",
+  "variant": "Regression",
+  "verify": "Create a minimal failing example for the most likely mistake. Write an assertion that accepts the reference behavior and rejects that mistake."
+}
