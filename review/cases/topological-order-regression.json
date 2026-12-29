@@ -1,0 +1,8 @@
+{
+  "topic": "Topological order",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Order directed A to B and B to C",
+  "expect": "A precedes B and B precedes C",
+  "variant": "Regression",
+  "verify": "Create a minimal failing example for the most likely mistake. Write an assertion that accepts the reference behavior and rejects that mistake."
+}
