@@ -1,0 +1,8 @@
+{
+  "topic": "Components",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Count components of A-B and C-D",
+  "expect": "There are two components",
+  "variant": "Repeatability",
+  "verify": "Repeat the exercise twice with identical inputs and fixed randomness. Compare the relevant outputs and account for any variation."
+}
