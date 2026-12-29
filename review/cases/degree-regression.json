@@ -1,0 +1,8 @@
+{
+  "topic": "Degree",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Count neighbors of B in A-B, B-C, B-D",
+  "expect": "B has degree three",
+  "variant": "Regression",
+  "verify": "Create a minimal failing example for the most likely mistake. Write an assertion that accepts the reference behavior and rejects that mistake."
+}
