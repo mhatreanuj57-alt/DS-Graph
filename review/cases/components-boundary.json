@@ -1,0 +1,8 @@
+{
+  "topic": "Components",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Count components of A-B and C-D",
+  "expect": "There are two components",
+  "variant": "Boundary",
+  "verify": "Reduce the fixture to the smallest valid case. Derive its expected result before testing it."
+}
