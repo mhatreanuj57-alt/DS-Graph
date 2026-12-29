@@ -1,0 +1,8 @@
+{
+  "topic": "Components",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Count components of A-B and C-D",
+  "expect": "There are two components",
+  "variant": "Independent check",
+  "verify": "Compute the same result with a second method or reference implementation and reconcile any discrepancy."
+}
