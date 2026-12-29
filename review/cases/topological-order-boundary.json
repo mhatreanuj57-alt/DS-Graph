@@ -1,0 +1,8 @@
+{
+  "topic": "Topological order",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Order directed A to B and B to C",
+  "expect": "A precedes B and B precedes C",
+  "variant": "Boundary",
+  "verify": "Reduce the fixture to the smallest valid case. Derive its expected result before testing it."
+}
