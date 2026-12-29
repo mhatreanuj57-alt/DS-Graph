@@ -1,0 +1,8 @@
+{
+  "topic": "Shortest path",
+  "setup": "Use a small graph and inspect the corresponding lesson or trace",
+  "exercise": "Compare direct A-C cost 6 to A-B-C costs 2 and 3",
+  "expect": "The indirect path costs 5",
+  "variant": "Worked example",
+  "verify": "Trace the fixture by hand. Record the intermediate values and compare the final result with the stated expectation."
+}
