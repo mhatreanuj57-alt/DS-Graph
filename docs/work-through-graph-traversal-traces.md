@@ -23,3 +23,9 @@ E remains unreachable in a single-source trace. A full component sweep starts a 
 Join two triangles at a single shared vertex V.
 
 Removing V leaves two disconnected edges. Removing an unshared vertex leaves one connected component.
+
+## Trace a weighted relaxation
+
+Use directed edges A to B of weight 6, A to C of weight 2 and C to B of weight 1.
+
+Relaxing through C improves the distance to B from 6 to 3. The predecessor becomes C.
