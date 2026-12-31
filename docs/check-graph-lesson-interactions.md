@@ -17,3 +17,9 @@ Verify the current highlight follows the vertex identity and the step number sta
 Choose a wrong answer in a practice quiz, read the explanation and retry if available.
 
 Compare the explanation to the displayed graph and verify stale feedback clears when changing questions.
+
+## Check source references
+
+Compare a lesson page reference with its corresponding session note under content/session-notes.
+
+Record any mismatch by lesson name. The upstream source guide is not bundled.
