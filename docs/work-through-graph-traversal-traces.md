@@ -11,3 +11,9 @@ After expanding A the queue is B, C. D appears once at depth two.
 Use undirected edges A-B, B-D and A-C. Visit B before C.
 
 The traversal returns through B to A before entering C. Backtracking does not add new discoveries.
+
+## Check an unreachable vertex
+
+Add isolated E to a connected four-node graph and start from A.
+
+E remains unreachable in a single-source trace. A full component sweep starts a separate traversal for E.
