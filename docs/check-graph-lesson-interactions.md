@@ -11,3 +11,9 @@ Compare the affected vertex and data structure before and after that operation.
 Pause mid-trace and rotate the WebGL view until two vertices exchange screen positions.
 
 Verify the current highlight follows the vertex identity and the step number stays fixed.
+
+## Review a quiz retry
+
+Choose a wrong answer in a practice quiz, read the explanation and retry if available.
+
+Compare the explanation to the displayed graph and verify stale feedback clears when changing questions.
