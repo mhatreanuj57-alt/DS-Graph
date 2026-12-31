@@ -23,3 +23,9 @@ Compare the explanation to the displayed graph and verify stale feedback clears 
 Compare a lesson page reference with its corresponding session note under content/session-notes.
 
 Record any mismatch by lesson name. The upstream source guide is not bundled.
+
+## Check small screen layout
+
+Open a diagram-heavy lesson at phone width and advance through its longest step.
+
+Verify that controls remain reachable and that scrolling the explanation does not unintentionally rotate the graph.
