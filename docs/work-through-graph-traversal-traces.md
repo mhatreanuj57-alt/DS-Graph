@@ -17,3 +17,9 @@ The traversal returns through B to A before entering C. Backtracking does not ad
 Add isolated E to a connected four-node graph and start from A.
 
 E remains unreachable in a single-source trace. A full component sweep starts a separate traversal for E.
+
+## Identify an articulation point
+
+Join two triangles at a single shared vertex V.
+
+Removing V leaves two disconnected edges. Removing an unshared vertex leaves one connected component.
